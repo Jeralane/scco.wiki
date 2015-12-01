@@ -3,7 +3,7 @@ Welcome to the scco wiki!
 - Login
 
 - Main Menu
-    - Member Information
+    - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
     - Account Verifier - SL
     - Account Verifier - GL
     - Official Receipts
