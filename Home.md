@@ -1,5 +1,6 @@
 Welcome to the scco wiki!
 
+### Getting Started
 - Login
 
 - Main Menu
