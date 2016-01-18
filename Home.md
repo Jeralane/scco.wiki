@@ -4,5 +4,5 @@ Welcome to the scco wiki!
 * README
 * Installation
 * Login
-* Features
+* [Main Features](https://github.com/Jeralane/scco/wiki/Main-Features)Main Features
 * Database
