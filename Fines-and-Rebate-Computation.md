@@ -4,8 +4,8 @@
 
 * Fines and Penalty - loan is overdue:
 
-    Interest = (daysOverDue * interestRatePerDay) * LoanDetails.LoanAmount;
-    Fines = (LoanBalance * dailyFinesRate) * daysOverDue;
+    `Interest = (daysOverDue * interestRatePerDay) * LoanDetails.LoanAmount;
+    Fines = (LoanBalance * dailyFinesRate) * daysOverDue;`
 
 
 
