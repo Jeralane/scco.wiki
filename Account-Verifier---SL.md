@@ -11,6 +11,6 @@
 * Loan Application
 * Special Loans
 * Loan Details
-* Fines/Rebate[Fines and Rebate Computation](https://github.com/Jeralane/scco/wiki/Fines-and-Rebate-Computation)
+* [Fines/Rebate](https://github.com/Jeralane/scco/wiki/Fines-and-Rebate-Computation)
 * Makers
 * Official Receipt
