@@ -11,6 +11,5 @@
 ***
 Remarks: dailyFinesRate is computed as:
 
-`FinesRatePerMonth = GlobalSettings.RateOfFines / 12;`
-
-`decimal dailyFinesRate = (FinesRatePerMonth*12)/totalDaysInYear;`
+    `FinesRatePerMonth = GlobalSettings.RateOfFines / 12;`
+    `decimal dailyFinesRate = (FinesRatePerMonth*12)/totalDaysInYear;`
