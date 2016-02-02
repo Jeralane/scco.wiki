@@ -9,5 +9,5 @@ Loan is overdue
     Interest = (daysOverDue * interestRatePerDay) * LoanDetails.LoanAmount;
     Fines = (LoanBalance * dailyFinesRate) * daysOverDue;`
 
-### Required settings:
+### Required settings
 * GlobalSettings.RateOfFines
