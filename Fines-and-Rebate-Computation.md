@@ -2,7 +2,7 @@
 
   `Rebate = (daysBeforeMaturity * interestRatePerDay) * LoanDetails.LoanAmount;`
 
-* Fines and Penalty - loan is overdue
+* Fines and Penalty - loan is overdue:
 
     Interest = (daysOverDue * interestRatePerDay) * LoanDetails.LoanAmount;
     Fines = (LoanBalance * dailyFinesRate) * daysOverDue;
