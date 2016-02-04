@@ -4,8 +4,8 @@ Welcome to the scco wiki!
 - Describe what has been modified in the new version
 
 * Member Information
-** Automatic Name Format
-** Additional Contact Information
+    - Automatic Name Format
+    - Additional Contact Information
   
 * Account Verifier - SL
   - More information
