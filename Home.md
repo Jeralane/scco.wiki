@@ -3,8 +3,8 @@ Welcome to the scco wiki!
 ### Whats New
 
 * Member Information
-- Automatic Name Format
-- Additional Contact Information
+  - Automatic Name Format
+  - Additional Contact Information
   
 * Account Verifier - SL
   - More information
