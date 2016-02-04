@@ -1,13 +1,13 @@
 ### Rebate
 Loan is settled before the maturity date
 
-    Rebate = (daysBeforeMaturity * interestRatePerDay) * LoanDetails.LoanAmount;
+    Rebate = (LoanDetails.LoanAmount * interestRatePerDay) * daysBeforeMaturity;
 
 ### Fines and Penalty
 Loan is overdue
 
-    Interest = (daysOverDue * interestRatePerDay) * LoanDetails.LoanAmount;
-    Fines = (LoanBalance * dailyFinesRate) * daysOverDue;`
+    Interest = (LoanDetails.LoanAmount * interestRatePerDay) * daysOverDue;
+    Fines = (LoanBalance * dailyFinesRate) * daysOverDue;
 
 ### Required settings
 * GlobalSettings.RateOfFines
