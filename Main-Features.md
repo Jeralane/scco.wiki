@@ -6,6 +6,6 @@
 - Cash Voucher
 - Teller/Collector
 - General Ledger Reports
-- Other Reports
+- [Other Reports](https://github.com/Jeralane/scco/wiki/Other-Reports)
 - Initial Setup
 - Administrator
