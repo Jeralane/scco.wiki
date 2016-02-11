@@ -1,4 +1,4 @@
-## Member Information Reports
+### Member Information Reports
 * Member List by Code
 * Member List by Name
 * Member List by Gender
@@ -7,7 +7,7 @@
 * Damayan Member List (PTTK Member)
 * Member List by Age
 
-## Schedule of Accounts Reports
+### Schedule of Accounts Reports
 * Schedule of Loan (by Member Code)
 * Schedule of Loan (by Member Name)
 * Schedule of Time Deposit (by Member Code)
@@ -16,7 +16,7 @@
 * Schedule of Savings Deposit (by Member Name)
 * Schedule of Share Capital (by Member Code)
 
-## Loan Reports
+### Loan Reports
 * Schedule of Loans
 * Aging of Loans
 * Loan Releases - Detailed
