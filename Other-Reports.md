@@ -23,7 +23,7 @@
 * Loan Releases - Summary
 * Non-performing Loans
 
-## Loan Notices
+### Loan Notices
 * Non-performing Loans
 * Loans Near Maturity
 * Overdue Loans
