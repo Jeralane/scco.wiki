@@ -17,7 +17,7 @@
 * Teller-Collector
 
 ## Loan Modules
-* Loan Receivable Accounts Setup
+* Accounts Setup
 * Loan Products
 * Special Loans
 * Loan Application
