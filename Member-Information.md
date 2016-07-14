@@ -17,7 +17,7 @@ Click the search button (magnifier icon) located on the upper right of the form 
 * `Age` - Member's Present Age
 * `Sex` - Member's Gender
 * `CivilStatus` - Single, Married, Divorced, or Widowed
-* `EducationalAttainment` - Member's Degree or Highest educational attainment
+* `EducationalAttainment` - Member's Degree or highest educational attainment
 
 ### Contact Information
 * `Telephone` - Home Phone Number
@@ -26,6 +26,7 @@ Click the search button (magnifier icon) located on the upper right of the form 
 * `Email` - Email Address
 * `Picture` - Member's Photo. Clicking Browse Photo button and selecting an image automatically updates the photo.
 * `Signature` - Member's Signature. Clicking Browse Signature button and selecting an image automatically updates the signature.
+
 ### Work and Finances
 * `Occupation` - Member's Occupation
 * `OccupationIncome` - Member's Monthly Income from Occupation
