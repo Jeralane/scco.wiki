@@ -16,18 +16,18 @@
 * Official Receipt
 * Teller-Collector
 
-## Loan Modules
+## Loan Receivables
 * Accounts Setup
 * Loan Products
 * Special Loans
 * Loan Application
 * Loan Reconstruction
 
-## Savings Deposit Modules
+## Savings Deposit
 * Accounts Setup
 * Daily Withdrawal Setup
 * Interest Posting
 
-## Time Deposit Modules
+## Time Deposit
 * Accounts Setup
 * Time Deposit Setup
