@@ -22,3 +22,37 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * Transaction locking
 * Immediate postings, no batch processing
 * Background processing system for report creation etc.
+
+## Record Management
+* Cooperative Information
+* [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
+* Chart Of Accounts
+* Users
+* Branches
+* Departments
+* Collectors
+* Area of Operation
+* Membership Types
+* Member Classification
+
+## Transaction Posting
+* Cash Voucher
+* Journal Voucher
+* Official Receipt
+* Teller-Collector
+
+## Loan Receivables
+* Accounts Setup
+* Loan Products
+* Special Loans
+* Loan Application
+* Loan Reconstruction
+
+## Savings Deposit
+* Accounts Setup
+* Daily Withdrawal Setup
+* Interest Posting
+
+## Time Deposit
+* Accounts Setup
+* Time Deposit Setup
