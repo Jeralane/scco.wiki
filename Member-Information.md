@@ -23,7 +23,7 @@ Click the search button (magnifier icon) located on the upper right of the form 
 Member Validation Form ensures you are creating a new member based on the information you will provide. After you have entered the required names and new Member Code, you have to click the Refresh button. This will generate a list of formatted Member Names you can select
 
 ### Search Member Form
-This form allows you to find an existing member based on the information you provide. By typing either `MemberCode` or `MemberName` on the Keyword, the search form will display a list of members that matches that keyword. You have 3 ways to select a member
+This form allows you to find an existing member based on the information you provide. By typing either `MemberCode` or `MemberName` on the Keyword, the search form will display a list of members that matches that keyword. You have 3 ways to select a member:
 * Press `Enter` twice to select the first match
-* Double-Click an item on the list
+* `Double-Click` an item on the list
 * Navigate in the list and press `F12` on the highlighted item.
