@@ -1,15 +1,15 @@
-Control Buttons
-## Add New Record
+## Record Management
+### Add New Record
 Click the add button (plus icon) located on the upper right of the form to load the [Member Validation Form](#member-validation). If the Member Validation Form succeeds, the Member Code and Member Name will be displayed. You may also provide General Information, Contact Information, Work and Finances and Membership Information of the new member before saving.
 
-## Search Existing Record
+### Search Existing Record
 Click the search button (magnifier icon) located on the upper right of the form to load the [Member Search Form](#search-member-form). If you have successfully selected an existing member, the information related to that member will be displayed.
 
-## Saving or Updating Record
+### Saving or Updating Record
 Click the save button (check icon) located on the upper right of the form to save the changes you have made to the currently selected member.
 
-## Deleting a Record
-Click the deelte button (minus icon) located on the upper right of the form to delete the currently selected member. WARNING: Transactions made by the current member may be lost so make precautions when performing this task.
+### Deleting a Record
+Click the delete button (minus icon) located on the upper right of the form to delete the currently selected member. WARNING: Transactions made by the current member may be lost so make precautions when performing this task.
 
 ## Members' Information Panel
 
