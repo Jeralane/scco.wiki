@@ -1,4 +1,4 @@
-## Account Verifier - General Ledger
+## Account Information
 * Total Debit
 * Total Credit
 * Account Name
