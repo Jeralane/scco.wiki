@@ -8,6 +8,15 @@ Click the search button (magnifier icon) located on the upper right of the form 
 ## Members' Information Panel
 
 ### General Information
+* `MemberCode` - A unique identifier for each member.
+* `MemberName` - The name that will be displayed on his or her transactions. Click the Edit Name button if you wish to change the name of the member.
+* `Addresses` - `Address1`, `Address2`, `Address3`
+* `HomeOwnership - Owned, Rented, or Living With Relatives
+* `BirthDate` - Date of Birth
+* `BirthPlace` - Place of Birth
+* `Gender` - Male or Female
+* `CivilStatus` - Single, Married, Divorced, or Widowed
+* `Degree` - Highest educational attainment
 
 ### Contact Information
 
