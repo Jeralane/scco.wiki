@@ -5,6 +5,12 @@ Click the add button (plus icon) located on the upper right of the form to load 
 ## Search Existing Record
 Click the search button (magnifier icon) located on the upper right of the form to load the [Member Search Form](#search-member-form). If you have successfully selected an existing member, the information related to that member will be displayed.
 
+## Saving or Updating Record
+Click the save button (check icon) located on the upper right of the form to save the changes you have made to the currently selected member.
+
+## Deleting a Record
+Click the deelte button (minus icon) located on the upper right of the form to delete the currently selected member. WARNING: Transactions made by the current member may be lost so make precautions when performing this task.
+
 ## Members' Information Panel
 
 ### General Information
