@@ -1,8 +1,8 @@
 ## Quick Navigation
 - [Home](https://github.com/Jeralane/scco/wiki)
 - [Installation](https://github.com/Jeralane/scco/wiki/Installation)
-- Database
-- Troubleshooting
+- [Database](https://github.com/Jeralane/scco/wiki/Database)
+- [Troubleshooting](https://github.com/Jeralane/scco/wiki/Troubleshooting)
 - FAQs
 
 ## Main Features
