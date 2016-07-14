@@ -1,33 +1,12 @@
-## Record Management
-* Cooperative Information
-* [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
-* Chart Of Accounts
-* Users
-* Branches
-* Departments
-* Collectors
-* Area of Operation
-* Membership Types
-* Member Classification
-
-## Transaction Posting
-* Cash Voucher
-* Journal Voucher
-* Official Receipt
-* Teller-Collector
-
-## Loan Receivables
-* Accounts Setup
-* Loan Products
-* Special Loans
-* Loan Application
-* Loan Reconstruction
-
-## Savings Deposit
-* Accounts Setup
-* Daily Withdrawal Setup
-* Interest Posting
-
-## Time Deposit
-* Accounts Setup
-* Time Deposit Setup
+## Main Features
+- [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
+- [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
+- [Account Verifier - GL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-GL)
+- Official Receipts
+- Journal Voucher
+- Cash Voucher
+- Teller/Collector
+- General Ledger Reports
+- [Other Reports](https://github.com/Jeralane/scco/wiki/Other-Reports)
+- Initial Setup
+- Administrator
