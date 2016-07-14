@@ -10,22 +10,22 @@ Click the search button (magnifier icon) located on the upper right of the form 
 ### General Information
 * `MemberCode` - A unique identifier for each member.
 * `MemberName` - The name that will be displayed on his or her transactions. Click the Edit Name button if you wish to change the name of the member.
-* `Addresses` - `Address1`, `Address2`, `Address3`
+* `Address1`, `Address2`, `Address3` - Addresses fields
 * `HomeOwnership` - Owned, Rented, or Living With Relatives
 * `BirthDate` - Date of Birth
 * `BirthPlace` - Place of Birth
-* `Gender` - Male or Female
+* `Age` - Present Member's Age
+* `Sex` - Member's Gender
 * `CivilStatus` - Single, Married, Divorced, or Widowed
-* `Degree` - Highest educational attainment
+* `EducationalAttainment` - Member's Degree or Highest educational attainment
 
 ### Contact Information
-* `Home` - Home Phone Number
-* `Mobile` - Mobile Phone Number
-* `Business` - Business Phone Number
+* `Telephone` - Home Phone Number
+* `MobilePhone` - Mobile Phone Number
+* `BusinessPhone` - Business Phone Number
 * `Email` - Email Address
-* `Photo` - Click Browse Photo button to insert or change member's photo. This is automatically saved.
-* `Signature` - Click Browse Signature button to insert or change member's signature. This is automatically saved.
-
+* `Picture` - Member's Photo. Clicking Browse Photo button and selecting an image automatically updates the photo.
+* `Signature` - Member's Signature. Clicking Browse Signature button and selecting an image automatically updates the signature.
 ### Work and Finances
 * `Occupation` - Member's Occupation
 * `OccupationIncome` - Member's Monthly Income from Occupation
