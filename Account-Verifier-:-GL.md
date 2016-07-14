@@ -6,7 +6,7 @@
 * List of Transactions
 
 ## Searching an Account
-Click the Search Account button to load the [Search Account Form](#search-account-form). Account Verifier - GL collects records from the following table:
+Click the Search Account button to load the [Search Account Form](#search-account-form). After you have selcted an account, the verifier will collect records from the following sources and displays a list of transactions:
 * General Ledger Balance - Records for the beginning balance of an account.
 * Cash Voucher - Records for cash releases.
 * Journal Voucher - Records for non-cash transactions.
