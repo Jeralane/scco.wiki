@@ -19,6 +19,12 @@ Click the search button (magnifier icon) located on the upper right of the form 
 * `Degree` - Highest educational attainment
 
 ### Contact Information
+* `Home` - Home Phone Number
+* `Mobile` - Mobile Phone Number
+* `Business` - Business Phone Number
+* `Email` - Email Address
+* `Photo` - Click Browse Photo button to insert or change member's photo. This is automatically saved.
+* `Signature` - Click Browse Signature button to insert or change member's signature. This is automatically saved.
 
 ### Work and Finances
 
