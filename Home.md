@@ -3,14 +3,6 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 
 ##Overview
 
-###Security and Other Features
-
-* Control user access to functions and data
-* Powerful system administration functions
-* Transaction locking
-* Immediate postings, no batch processing
-* Background processing system for report creation etc.
-
 ### Record Management
 * Cooperative Information
 * [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
@@ -44,3 +36,10 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 ### Time Deposit
 * Accounts Setup
 * Time Deposit Setup
+
+### Security and Other Features
+* Control user access to functions and data
+* Powerful system administration functions
+* Transaction locking
+* Immediate postings, no batch processing
+* Background processing system for report creation etc.
