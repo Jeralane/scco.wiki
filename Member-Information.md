@@ -27,6 +27,20 @@ Click the search button (magnifier icon) located on the upper right of the form 
 * `Signature` - Click Browse Signature button to insert or change member's signature. This is automatically saved.
 
 ### Work and Finances
+* `Occupation` - Member's Occupation
+* `Income1` - Member's Monthly Income from Occupation
+* `Business` - Member's Other Business
+* `Income2` - Member's Monthly Income from Other Business
+* `SpouseOccupation` - Spouse's Occupation
+* `SpouseIncome1` - Spouse's Monthly Income from Occupation
+* `SpouseBusiness` - Spouse's Other Business
+* `SpouseIncome2` - Member's Monthly Income from Other Business
+* `Beneficiary` - Name of beneficiary
+* `Relationship` - Relationship of the beneficiary to member
+* `Beneficiary1` - Name of beneficiary
+* `Relationship1` - Relationship of the beneficiary to member
+* `Beneficiary2` - Name of beneficiary
+* `Relationship2` - Relationship of the beneficiary to member
 
 ### Membership Information
 
