@@ -1,5 +1,6 @@
 ## Quick Navigation
 - [Home](https://github.com/Jeralane/scco/wiki)
+- [Installation]
 
 ## Main Features
 - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
