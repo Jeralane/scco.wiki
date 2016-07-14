@@ -24,10 +24,10 @@
 * Loan Reconstruction
 
 ## Savings Deposit Modules
-* Savings Deposit Accounts Setup
-* Daily Savings Withdrawal Setup
-* Interest on Share Deposit Posting
+* Accounts Setup
+* Daily Withdrawal Setup
+* Interest Posting
 
 ## Time Deposit Modules
-* Time Deposit Accounts Setup
+* Accounts Setup
 * Time Deposit Setup
