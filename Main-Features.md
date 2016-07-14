@@ -1,6 +1,6 @@
 - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
 - [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
-- [Account Verifier - GL](Account-Verifier-:-GL)
+- [Account Verifier - GL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-GL)
 - Official Receipts
 - Journal Voucher
 - Cash Voucher
