@@ -3,19 +3,7 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 
 ##Overview
 
-- [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
-- [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
-- Account Verifier - GL
-- Official Receipts
-- Journal Voucher
-- Cash Voucher
-- Teller/Collector
-- General Ledger Reports
-- [Other Reports](https://github.com/Jeralane/scco/wiki/Other-Reports)
-- Initial Setup
-- Administrator
-
-##Security and Other Features
+###Security and Other Features
 
 * Control user access to functions and data
 * Powerful system administration functions
@@ -23,7 +11,7 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * Immediate postings, no batch processing
 * Background processing system for report creation etc.
 
-## Record Management
+### Record Management
 * Cooperative Information
 * [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
 * Chart Of Accounts
@@ -35,24 +23,24 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * Membership Types
 * Member Classification
 
-## Transaction Posting
+### Transaction Posting
 * Cash Voucher
 * Journal Voucher
 * Official Receipt
 * Teller-Collector
 
-## Loan Receivables
+### Loan Receivables
 * Accounts Setup
 * Loan Products
 * Special Loans
 * Loan Application
 * Loan Reconstruction
 
-## Savings Deposit
+### Savings Deposit
 * Accounts Setup
 * Daily Withdrawal Setup
 * Interest Posting
 
-## Time Deposit
+### Time Deposit
 * Accounts Setup
 * Time Deposit Setup
