@@ -1,18 +1,17 @@
 ## Record Management
-### Add New Record
+### Add New Member
 Click the add button (plus icon) located on the upper right of the form to load the [Member Validation Form](#member-validation). If the Member Validation Form succeeds, the Member Code and Member Name will be displayed. You may also provide General Information, Contact Information, Work and Finances and Membership Information of the new member before saving.
 
-### Search Existing Record
+### Search Existing Member
 Click the search button (magnifier icon) located on the upper right of the form to load the [Member Search Form](#search-member-form). If you have successfully selected an existing member, the information related to that member will be displayed.
 
-### Saving or Updating Record
+### Saving or Updating Member
 Click the save button (check icon) located on the upper right of the form to save the changes you have made to the currently selected member.
 
-### Deleting a Record
+### Deleting a Member
 Click the delete button (minus icon) located on the upper right of the form to delete the currently selected member. WARNING: Transactions made by the current member may be lost so make precautions when performing this task.
 
 ## Members' Information Panel
-
 ### General Information
 * `MemberCode` - A unique identifier for each member.
 * `MemberName` - The name that will be displayed on his or her transactions. Click the Edit Name button if you wish to change the name of the member.
