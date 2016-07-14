@@ -28,24 +28,37 @@ Click the search button (magnifier icon) located on the upper right of the form 
 
 ### Work and Finances
 * `Occupation` - Member's Occupation
-* `Income1` - Member's Monthly Income from Occupation
+* `OccupationIncome` - Member's Monthly Income from Occupation
 * `Business` - Member's Other Business
-* `Income2` - Member's Monthly Income from Other Business
+* `BusinessIncome` - Member's Monthly Income from Other Business
 * `SpouseOccupation` - Spouse's Occupation
-* `SpouseIncome1` - Spouse's Monthly Income from Occupation
+* `SpouseOccupationIncome` - Spouse's Monthly Income from Occupation
 * `SpouseBusiness` - Spouse's Other Business
-* `SpouseIncome2` - Member's Monthly Income from Other Business
-* `Beneficiary` - Name of beneficiary
-* `Relationship` - Relationship of the beneficiary to member
-* `Beneficiary1` - Name of beneficiary
-* `Relationship1` - Relationship of the beneficiary to member
-* `Beneficiary2` - Name of beneficiary
-* `Relationship2` - Relationship of the beneficiary to member
+* `SpouseBusinessIncome` - Member's Monthly Income from Other Business
+* `Beneficiary1Name` - Name of beneficiary
+* `Beneficiary1Relationship` - Relationship of the beneficiary to member
+* `Beneficiary2Name` - Name of beneficiary
+* `Beneficiary2Relationship` - Relationship of the beneficiary to member
+* `Beneficiary3Name` - Name of beneficiary
+* `Beneficiary3Relationship` - Relationship of the beneficiary to member
 
 ### Membership Information
-
-
-
+* `IsMember` - Active member
+* `MembershipDate` - Membership Date
+* `IsAccountClosed` - Closed Account
+* `AccountClosedSince` - Date Account Closed
+* `IsDamayanMember` - PTTK Member
+* `DamayanMemberSince` - PTTK Membership Date
+* `PreMembershipSeminarDate` - Date when member attends the Pre-Membership Seminar
+* `ShareCapitalReceiptNo` - Share Capital OR Number
+* `ShareCapitalDepositDate` - Share Capital Deposit Date
+* `ShareCapitalAmount` - Share Capital Deposit Amount
+* `MembershipType` - Membership Type (Regular, Associate, etc)
+* `Classification` - Members' classification
+* `AreaCode` - Area of operation where member resides
+* `CollectorName` - Name of Collector
+* `BranchName` - Branch Name
+* `Department` - Department Name
 
 ## Other Feature
 ### Member Validation
