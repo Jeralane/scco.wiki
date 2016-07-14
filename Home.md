@@ -22,20 +22,18 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * Teller-Collector
 
 ### Loan Receivables
-* Accounts Setup
-* Loan Products
-* Special Loans
-* Loan Application
-* Loan Reconstruction
+* Loan Products Management
+* Configuration for Special Loans
+* Loan Application Module
+* Paid-Interest and Add-On Loan Reconstruction
 
 ### Savings Deposit
-* Accounts Setup
 * Daily Withdrawal Setup
 * Interest Posting
 
 ### Time Deposit
-* Accounts Setup
-* Time Deposit Setup
+* Simplifies withdrawal, rollover or termination
+* Displays automated computation
 
 ### Security and Other Features
 * Control user access to functions and data
