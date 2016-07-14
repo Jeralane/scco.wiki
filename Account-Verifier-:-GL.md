@@ -1,11 +1,9 @@
-This module display General Ledger transaction details per account.
-
-## Information Displayed
+## Account Verifier - General Ledger
 * Total Debit
 * Total Credit
 * Account Name
 * Ending Balance
-* Transaction Details
+* List of Transactions
 
 ## Search Account
 Click the Search Account button to load the [Search Account Form](#search-account-form). Account Verifier - GL collects records from the following table:
