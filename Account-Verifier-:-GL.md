@@ -1,5 +1,3 @@
-#Account Verifier : GL
-
 This module display General Ledger transaction details per account. Click the Search Account button to load the [Search Account Form](#search-account-form).
 
 ### Search Account Form
