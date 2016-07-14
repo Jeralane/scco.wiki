@@ -1,6 +1,6 @@
 ## Record Management
 ### Add New Member
-Click the add button (plus icon) located on the upper right of the form to load the [Member Validation Form](#member-validation). If the Member Validation Form succeeds, the Member Code and Member Name will be displayed. You may also provide General Information, Contact Information, Work and Finances and Membership Information of the new member before saving.
+Click the add button (plus icon) located on the upper right of the form to load the [Member Validation Form](#member-validation). If the Member Validation Form succeeds, the `MemberCode` and `MemberName` will be displayed. You may also provide General Information, Contact Information, Work and Finances and Membership Information of the new member before saving.
 
 ### Search Existing Member
 Click the search button (magnifier icon) located on the upper right of the form to load the [Member Search Form](#search-member-form). If you have successfully selected an existing member, the information related to that member will be displayed.
