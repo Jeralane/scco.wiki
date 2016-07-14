@@ -14,7 +14,7 @@ Click the search button (magnifier icon) located on the upper right of the form 
 * `HomeOwnership` - Owned, Rented, or Living With Relatives
 * `BirthDate` - Date of Birth
 * `BirthPlace` - Place of Birth
-* `Age` - Present Member's Age
+* `Age` - Member's Present Age
 * `Sex` - Member's Gender
 * `CivilStatus` - Single, Married, Divorced, or Widowed
 * `EducationalAttainment` - Member's Degree or Highest educational attainment
