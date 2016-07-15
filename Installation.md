@@ -3,7 +3,7 @@
 * Run SCCO Accounting System 2.x.x.x setup.exe and follow the instructions.
 * Once the installation is finished, [update the database configuration](https://github.com/Jeralane/scco/wiki/Database-Configuration).
  
-Note: On Windows 7 or later you might be required to install [other requirements](#other-requirements).
+Note: For machines with newly installed Windows 7 or later you might be required to install [other requirements](#other-requirements).
 
 ## Credits
 SCCO Accounting System v2 uses the following third-party free components that require disclosure:
