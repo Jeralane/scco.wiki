@@ -1,5 +1,5 @@
 ## Introduction
-Accounting System v2 uses MySQL Database for [several reasons](https://www.mysql.com/why-mysql/topreasons.html). MySQL have many best features and it makes our work more easy & fast.
+MySQL have many best features and it makes our work more easy & fast. Accounting System v2 uses MySQL Database considering these [top reasons](https://www.mysql.com/why-mysql/topreasons.html). 
 
 ## Installation
 The simplest and recommended method is to download MySQL Installer (for Windows) and let it install and configure all of the MySQL products on your system. Follow the procedure [here](https://dev.mysql.com/doc/mysql-installer/en/mysql-installer-gui.html) and make sure to configure it as Server in Setup Type.
