@@ -5,7 +5,7 @@ MySQL have many best features and it makes our work more easy & fast. Accounting
 The simplest and recommended method is to download MySQL Installer (for Windows) and let it install and configure all of the MySQL products on your system. Follow the procedure [here](https://dev.mysql.com/doc/mysql-installer/en/mysql-installer-gui.html) and make sure to configure it as Server in Setup Type.
 
 ## Troubleshooting
-Here are some guide that may help resolve some database-related issues in Accounting System v2
+Here are some guides that may help resolve some database-related issues in Accounting System v2.
 
 ### Unable to connect to database
 * Make sure that the server is running. If it is not, clients cannot connect to it
