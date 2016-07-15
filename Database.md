@@ -2,7 +2,7 @@
 Accounting System v2 uses MySQL Database for [several reasons](https://www.mysql.com/why-mysql/topreasons.html). MySQL have many best features and it makes our work more easy & fast.
 
 ## Installation
-The simplest and recommended method is to download MySQL Installer (for Windows) and let it install and configure all of the MySQL products on your system. Follow the procedure [here](https://dev.mysql.com/doc/mysql-installer/en/mysql-installer-gui.html). Make sure to configure it as Server in Setup Type.
+The simplest and recommended method is to download MySQL Installer (for Windows) and let it install and configure all of the MySQL products on your system. Follow the procedure [here](https://dev.mysql.com/doc/mysql-installer/en/mysql-installer-gui.html) and make sure to configure it as Server in Setup Type.
 
 ## Troubleshooting
 ### Unable to connect to database
