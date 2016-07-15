@@ -1,5 +1,4 @@
-To be able to use the SCCO Accounting System v2, you must provide the database configuration details to connect to an existing SCCO Accounting System v2 databases.
-
+SCCO Accounting System v2 has a default database configuration that may require to be set when newly installed. 
 
 * On the Login window, press CTRL+F5. The Database Configuration window should appear.
 * Provide the details to which the accounting system should connect. 
