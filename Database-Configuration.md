@@ -8,7 +8,7 @@ To be able to use the SCCO Accounting System v2, you must provide the database c
  * Branch : This will set the branch dedicated for this application's database
 
 ### Advanced Settings
-For advanced users, you may require to change the default settings
+For advanced users, you may require to change the default settings. Press CTRL+F5 again to display the advanced panel. Be alarmed that the default settings may be lost or overwritten.
 * MySQL Password : The password used to connect with the database
 * MySQL Port : The dedicated port for the database
 * Create Database : Allows you to copy an existing database (MySQL Password required)
