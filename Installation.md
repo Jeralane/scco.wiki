@@ -7,7 +7,7 @@ Note: On Windows 7 or later you might be required to install [other requirements
 
 ## Credits
 SCCO Accounting System v2 uses the following third-party free components that require disclosure:
-* [SAP Crystal Reports, developer version for Microsoft Visual Studio](http://go.sap.com/product/analytics/crystal-visual-studio.html)
+* [SAP Crystal Reports](http://go.sap.com/product/analytics/crystal-visual-studio.html)
 * [MySQL Community Server](https://dev.mysql.com/downloads/mysql/)
 * [Ubuntu Font Family](http://font.ubuntu.com/)
 
