@@ -1,4 +1,4 @@
-## Installation
+## Instructions
 * Download the latest installation package from our [Dropbox](https://www.dropbox.com/home/SCCO/Installer/) and save it to your computer.
 * Run SCCO Accounting System 2.x.x.x setup.exe and follow the instructions.
 * Once the installation is finished, [update the database configuration](https://github.com/Jeralane/scco/wiki/Database-Configuration).
