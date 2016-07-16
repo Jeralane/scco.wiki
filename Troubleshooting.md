@@ -1,1 +1,1 @@
-* [Unable to connect to database](https://github.com/Jeralane/scco/wiki/Troubleshooting-Database-Issues#unable-to-connect-to-database)
+* [Unable to connect to database](https://github.com/Jeralane/scco/wiki/Database#unable-to-connect-to-database)
