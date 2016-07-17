@@ -9,4 +9,4 @@ The following describe the procedure of posting a Savings Withdrawal:
   * Amount
 * Click Post.
 
-NOTE: Cash Voucher # and Date are read-only fields and are based on the [Daily Withdrawal Setup](https://github.com/Jeralane/scco/wiki/Daily-Withdrawal-Setup).
+NOTE: Cash Voucher Number and Date are read-only fields and are based on the [Daily Withdrawal Setup](https://github.com/Jeralane/scco/wiki/Daily-Withdrawal-Setup).
