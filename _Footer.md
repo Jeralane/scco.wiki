@@ -1,1 +1,1 @@
-Accounting System v2 ° 2013
+Accounting System v2
