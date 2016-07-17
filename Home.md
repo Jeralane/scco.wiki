@@ -28,7 +28,7 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * Paid-Interest and Add-On Loan Reconstruction
 
 ### Savings Deposit
-* Easily manage transactions per member using [Savings Deposit Module](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module) and Withdrawal Module.
+* Easily manage transactions per member using [Savings Deposit Module](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module) and [Withdrawal Module](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal-Module).
 
 ### Time Deposit
 * Simplifies withdrawal, rollover or termination
