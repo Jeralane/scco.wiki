@@ -1,4 +1,4 @@
-Savings Deposit Module facilitates posting of savings deposit. It is integrated in the [Account Verifer - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL) to ensure you are aware of the account status of the member.
+Savings Deposit Module facilitates posting of Savings Deposit. It is integrated in the [Account Verifer - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL) to ensure you are aware of the account status of the member.
 
 The following describe the procedure of posting a Savings Deposit:
 * Check the account of the member using Accoung Verifier - SL
