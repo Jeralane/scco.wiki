@@ -9,4 +9,4 @@ The following describe the procedure of posting a Savings Deposit:
   * Denomination - optional
 * Click Post.
 
-NOTE: This module looks for an existing deposit account of the member. If the member has multiple types of Savings Deposit account, it will use the first that it will find. If the member has no existing Savings Deposit account, you will be prompted to use the [Teller and Collector Entry Feature](xxx).
+NOTE: This module looks for an existing deposit account of the member. If the member has multiple types of Savings Deposit account, it will use the first that it will find. If the member has no existing Savings Deposit account, you will be prompted to use the [Teller and Collector Entry Feature](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Entry-Form).
