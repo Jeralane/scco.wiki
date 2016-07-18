@@ -4,10 +4,10 @@ Chart of Accounts information are kept in the `chart` table. The following descr
 * `ID` - Unique identifier
 * `CODE` - Account Code
 * `TITLE` - Account Title
-* `NATURE` - Debit or Credit
+* `NATURE` - D or C which stands for Debit and Credit respectively
 * `CODE_NO` - A grouping code used in Financial Reporting
-* `FLOW` - Include in Cash Flow Processing
-* `SL` - `T` value denotes it will be included in Subsidiary Ledger Processing like [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
+* `FLOW` - Determine whether to include it in Cash Flow Processing
+* `SL` - Determine whether to include it in Subsidiary Ledger Processing like [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
 * `CLOSE` - (true/false) Closed Account
 * `SCODE` - Code used by [Schedule of Accounts Report](https://github.com/Jeralane/scco/wiki/Other-Reports#schedule-of-accounts-reports). The following are the default settings:
   * 1 - Schedule of Loans
