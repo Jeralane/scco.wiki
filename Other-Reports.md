@@ -8,13 +8,7 @@
 * Member List by Age
 
 ### Schedule of Accounts Reports
-* Schedule of Loan (by Member Code)
-* Schedule of Loan (by Member Name)
-* Schedule of Time Deposit (by Member Code)
-* Schedule of Time Deposit (by Member Name)
-* Schedule of Savings Deposit (by Member Code)
-* Schedule of Savings Deposit (by Member Name)
-* Schedule of Share Capital (by Member Code)
+* This reports depends on the `SCODE` in the [Chart of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts). You may have up to 10 group of accounts and can be sorted either by Member Code or Member Name
 
 ### Loan Reports
 * Schedule of Loans
