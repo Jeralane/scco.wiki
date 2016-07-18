@@ -9,7 +9,7 @@ Chart of Accounts information are kept in the `chart` table. The following descr
 * `FLOW` - Include in Cash Flow Processing
 * `SL` - `T` value denotes it will be included in Subsidiary Ledger Processing like [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
 * `CLOSE` - (true/false) Closed Account
-* `SCODE` - Code used by Schedule of Accounts Report. The following are the default settings:
+* `SCODE` - Code used by **Schedule of Accounts Report**. The following are the default settings:
   * 1 - Schedule of Loans
   * 2 - Schedule of Time Deposits
   * 3 - Schedule of Interest Income from Loans
