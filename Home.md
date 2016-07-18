@@ -6,7 +6,7 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 ### Record Management
 * [Cooperative Information](https://github.com/Jeralane/scco/wiki/Cooperative-Information)
 * [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
-* Chart Of Accounts
+* [Chart Of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
 * Users
 * Branches
 * Departments
