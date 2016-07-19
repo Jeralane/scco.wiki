@@ -9,11 +9,11 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * [Chart Of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
 * Users
 * [Branches](https://github.com/Jeralane/scco/wiki/Branches)
-* Departments
-* Collectors
-* Area of Operation
-* Membership Types
-* Member Classification
+* [Departments](https://github.com/Jeralane/scco/wiki/Departments)
+* [Collectors]((https://github.com/Jeralane/scco/wiki/Collectors)
+* [Area of Operation]((https://github.com/Jeralane/scco/wiki/Area of Operation)
+* [Membership Types]((https://github.com/Jeralane/scco/wiki/Membership-Types)
+* [Member Classification]((https://github.com/Jeralane/scco/wiki/Member Classification)
 
 ### Transaction Posting
 * Cash Voucher
