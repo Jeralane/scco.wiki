@@ -12,4 +12,4 @@ Branches information are kept in the `branches` table. The following describe th
 * Search - Search a branch
 
 ### See Also
-* [Member Information Form](https://github.com/Jeralane/scco/wiki/Member-Information)
+* [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
