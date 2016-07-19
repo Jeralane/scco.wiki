@@ -12,5 +12,5 @@ Area of Operation information are kept in the `areas` table. The following descr
 * Search - Search a area
 
 ### See Also
-* [Member Information Form](https://github.com/Jeralane/scco/wiki/Member-Information)
+* [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
 * [Loan Reports - Aging of Loans](https://github.com/Jeralane/scco/wiki/Loan-Reports#aging_of_loans)
