@@ -13,4 +13,4 @@ Area of Operation information are kept in the `areas` table. The following descr
 
 ### See Also
 * [Member Information Form](https://github.com/Jeralane/scco/wiki/Member-Information)
-* [Other Reports](https://github.com/Jeralane/scco/wiki/Other-Reports)
+* [Loan Reports - Aging of Loans](https://github.com/Jeralane/scco/wiki/Loan-Reports#aging_of_loans)
