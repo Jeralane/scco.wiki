@@ -14,6 +14,7 @@
   * 3 - Schedule of Interest Income from Loans
   * 4 - Schedule of Fines, Penalties, Surcharges
   * 5 - Schedule of Savings Deposit
+  * 6 - Schedule of Time Deposit - Consolidated
   * 7 - Schedule of Paid-up Share Capital - Common
   * 8 - Schedule of Loans Receivable - Loans in Litigation
   * 9 - Schedule of Paid-up Share Capital - Preferred
