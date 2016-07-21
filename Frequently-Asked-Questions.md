@@ -11,12 +11,12 @@
 
 ### How to set Savings Deposit Accounts
 * Open [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup)
-* Click **Savings Account** button. This will load the Savings Deposit Accounts Form
+* Click **Savings Deposit Accounts** button. This will load the Savings Deposit Accounts Form
 * Adding an account - Click Add and search for the account you want to be added
 * Removing an account - select an item in the Savings Deposit Accounts Form and click remove
 
 ### How to set Time Deposit Accounts
 * Open [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup)
-* Click **Time Deposits** button. This will load the Time Deposit Accounts Form
+* Click **Time Deposit Accounts** button. This will load the Time Deposit Accounts Form
 * Adding an account - Click Add and search for the account you want to be added
 * Removing an account - select an item in the Time Deposit Accounts Form and click remove
