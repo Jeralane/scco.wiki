@@ -40,7 +40,7 @@ When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wi
 When clicked, shows the [Posting Withdrawal Form](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal-Module). This button will only be enabled if the selected account is a Savings Deposit account. See also [How to set Savings Deposit accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts).
 
 ### Time Deposit
-When clicked, shows the [Time Deposit Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Module).
+When clicked, shows the [Time Deposit Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Module). This form facilitates posting of Time Deposit transactions
 
 ### TD Details
 This button is disabled by default. You must be in Account Details of a Time Deposit account to enable this button. Either of these two modules may display:
