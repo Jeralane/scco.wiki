@@ -7,10 +7,13 @@ The header portion provides general information describe below:
 * Selected Account
 
 ## Body
-* Summary Grid - Initially displayed or when **Show Summary** button is clicked. This DataGrid displays the ending balances of each accounts related to current member. Double-click an account to show the Account Details Grid
-* Details Grid - Display the detailed transactions of the selected account.
+### Summary Grid
+The Summary Grid is initially displayed or when **Show Summary** button is clicked. This DataGrid displays the ending balances of each accounts related to current member. Double-click an account to show the Account Details Grid
 
-## Sidebar
+### Details Grid
+The Details Grid is displayed or when **Show Details** button is clicked or when you double-click an item in the Summary Grid. This DataGrid displays the detailed transaction of an account related to current member. Double-clicking an item with details will load a module related to that account.
+
+## Control Panel
 The sidebar is a control panel for this module. The following describe the buttons and their respective features:
 ### Search Member
 When clicked, a Search Member Form will be displayed allowing you to select a member either by typing the `MemberCode` or `MemberName` in the Keyword. When you have successfully selected a member, Account Verifier - SL will execute some database command to retrieve the transactions he/she has made and refresh the form. The collected information will be displayed in the Summary Grid.
