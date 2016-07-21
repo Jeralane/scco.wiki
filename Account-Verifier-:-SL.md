@@ -8,7 +8,7 @@ The header portion provides general information describe below:
 
 ## Body
 ### Summary Grid
-The Summary Grid is initially displayed or when **Show Summary** button is clicked. This DataGrid displays the ending balances of each accounts related to current member. Double-click an account to show the Account Details Grid
+The Summary Grid is initially displayed or when [Show Summary](#show-summary) button is clicked. This DataGrid displays the ending balances of each accounts related to current member. Double-click an account to show the Account Details Grid
 
 ### Details Grid
 The Details Grid is displayed or when **Show Details** button is clicked or when you double-click an item in the Summary Grid. This DataGrid displays the detailed transaction of an account related to current member. Double-clicking an item with details will load a module related to that account.
