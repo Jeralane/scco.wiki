@@ -7,7 +7,7 @@ The header portion provides general information describe below:
 * Selected Account
 
 ## Body
-* Summary of Accounts Grid - Initially displayed or when **Show Summary** button is clicked. This DataGrid displays the summary of each accounts related to current member.
+* Summary of Accounts Grid - Initially displayed or when **Show Summary** button is clicked. This DataGrid displays the ending balances of each accounts related to current member.
 
 ## Sidebar
 * Search Member
@@ -30,3 +30,4 @@ The header portion provides general information describe below:
 
 ## See Also
 * [Chart of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
+* [How to make an account visible in the Account Verifier](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-make-an-account-visible-in-the-account-verifier)
