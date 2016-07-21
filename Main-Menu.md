@@ -8,7 +8,6 @@ The header portion of the Main Menu Form contains some of the informative detail
 
 ## Sidebar
 The sidebar provides the quick access to the main features of the Accounting System
-## Main Features
 - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information) - Manage Member Information
 - [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL) - Member's account verification module
 - [Account Verifier - GL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-GL) - Provide detailed transactions of a particular account
