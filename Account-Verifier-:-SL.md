@@ -36,7 +36,9 @@ When clicked, loads a preview of the Details of Account report.
 ### Savings Deposit
 When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module), allowing you to post a savings deposit transaction. An OR number is provided to speed up transaction.
 
-* **Savings Deposit** - Shows **Savings Deposit Form**
+### Withdrawal
+When clicked, shows the [Posting Withdrawal Form](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal-Module). This button will only be enabled if the selected account is a Savings Deposit account. See also [How to set Savings Deposit accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts).
+
 * **Withdrawal** - Shows the **Posting Withdrawal Form**
 * **Time Deposit** - Shows the **Time Deposit Form**
 * **TD Details** - Depending on the selected item in the Account Details Grid:
