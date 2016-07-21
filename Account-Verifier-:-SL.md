@@ -72,4 +72,6 @@ This button is disabled by default. You must be in Account Details of a Time Dep
 ## See Also
 * [Chart of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
 * [How to make an account visible in the Account Verifier](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-make-an-account-visible-in-the-account-verifier)
+* [How to set Loan Receivables Accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-loan-receivables-accounts)
 * [How to set Savings Deposit Accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts)
+* [How to set Time Deposit Accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-time-deposit-accounts)
