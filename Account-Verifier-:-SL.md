@@ -39,11 +39,14 @@ When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wi
 ### Withdrawal
 When clicked, shows the [Posting Withdrawal Form](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal-Module). This button will only be enabled if the selected account is a Savings Deposit account. See also [How to set Savings Deposit accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts).
 
-* **Withdrawal** - Shows the **Posting Withdrawal Form**
-* **Time Deposit** - Shows the **Time Deposit Form**
-* **TD Details** - Depending on the selected item in the Account Details Grid:
-  * **Time Deposit Details Form** - shows when selected item is a previous Time Deposit detail
-  * **Time Deposit Summary Form** - shows when the selected item is the latest Time Deposit detail 
+### Time Deposit
+When clicked, shows the [Time Deposit Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Module).
+
+### TD Details
+This button is disabled by default. You must be in Account Details of a Time Deposit account to enable this button. Either of these two modules may display:
+  * [Time Deposit Details Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Details-Module) - shows when selected item is a previous Time Deposit detail
+  * [Time Deposit Summary Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Summary-Module) - shows when the selected item is the latest Time Deposit detail 
+
 * **Loan Application**
 * **Special Loans**
 * **Loan Details**
