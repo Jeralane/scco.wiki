@@ -3,7 +3,7 @@
 - [Installation](https://github.com/Jeralane/scco/wiki/Installation)
 - [Troubleshooting](https://github.com/Jeralane/scco/wiki/Troubleshooting)
 - [Main Menu](https://github.com/Jeralane/scco/wiki/Main-Menu)
-- FAQs
+- [FAQs](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions)
 
 ## Main Features
 - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
