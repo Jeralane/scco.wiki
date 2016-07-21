@@ -47,12 +47,26 @@ This button is disabled by default. You must be in Account Details of a Time Dep
   * [Time Deposit Details Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Details-Module) - shows when selected item is a previous Time Deposit detail
   * [Time Deposit Summary Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Summary-Module) - shows when the selected item is the latest Time Deposit detail 
 
-* **Loan Application**
-* **Special Loans**
-* **Loan Details**
-* **Fines/Rebate** - See [Fines and Rebate Computation](https://github.com/Jeralane/scco/wiki/Fines-and-Rebate-Computation)
-* **Makers**
-* **Official Receipt**
+### Loan Application
+`Loading, please wait...`
+
+### Special Loans
+`Loading, please wait...`
+
+### Loan Details
+`Loading, please wait...`
+
+### Fines/Rebate
+`Loading, please wait...`
+
+### Makers
+`Loading, please wait...`
+
+### Co-Makers
+`Loading, please wait...`
+
+### Official Receipt
+`Loading, please wait...`
 
 
 ## See Also
