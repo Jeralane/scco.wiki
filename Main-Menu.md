@@ -15,7 +15,7 @@ The sidebar provides the quick access to the main features of the Accounting Sys
 - [Official Receipts](https://github.com/Jeralane/scco/wiki/Official-Receipts) - Manage cash-received transactions
 - [Journal Voucher](https://github.com/Jeralane/scco/wiki/Journal-Voucher) - Manage non-cash transactions
 - [Cash Voucher](https://github.com/Jeralane/scco/wiki/Cash-Voucher) - Manage cash-released transactions
-- [Teller and Collector](https://github.com/Jeralane/scco/wiki/Teller-and-Collector) - Offiial Receipts module specific to collectors and tellers
+- [Teller and Collector](https://github.com/Jeralane/scco/wiki/Teller-and-Collector) - Official Receipts module specific to collectors and tellers
 - [General Ledger Reports](https://github.com/Jeralane/scco/wiki/General-Ledger-Reports) - Provide Financial Reports
 - [Other Reports](https://github.com/Jeralane/scco/wiki/Other-Reports) - Member List, Schedule of Accounts, Loan Releases, etc.
 - [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup) - A feature dedicated for configuring many different settings that help Accounting System perform as required
