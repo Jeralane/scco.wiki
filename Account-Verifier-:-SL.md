@@ -31,7 +31,7 @@ When clicked, the Details Grid will be visible, hiding the Summary Grid. This al
 When clicked, loads a preview of the Details of Account report.
 
 ### Savings Deposit
-When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module), allowing you to post a savings deposit transaction. The last OR number available for the current user (Teller in this scenario) is provided to speed up transaction.
+When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module), allowing you to post a savings deposit transaction. An OR number is provided to speed up transaction.
 
 * **Savings Deposit** - Shows **Savings Deposit Form**
 * **Withdrawal** - Shows the **Posting Withdrawal Form**
