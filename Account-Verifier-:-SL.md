@@ -7,17 +7,32 @@ The header portion provides general information describe below:
 * Selected Account
 
 ## Body
-* Summary of Accounts Grid - Initially displayed or when **Show Summary** button is clicked. This DataGrid displays the ending balances of each accounts related to current member. Double-click an account to show the Account Details Grid
-* Account Details Grid - Display the detailed transactions of the selected account.
+* Summary Grid - Initially displayed or when **Show Summary** button is clicked. This DataGrid displays the ending balances of each accounts related to current member. Double-click an account to show the Account Details Grid
+* Details Grid - Display the detailed transactions of the selected account.
 
 ## Sidebar
 The sidebar is a control panel for this module. The following describe the buttons and their respective features:
-* **Search Member** - Shows the **Search Member Form** and then view his/her accounts
-* **Member Info** - Shows the read-only version of [Member Information Form](https://github.com/Jeralane/scco/wiki/Member-Information)
-* **Show Summary** - Make the Summary Grid visible, hide the Account Details Grid
-* **Print Summary** - Preview/Print Summary of Accounts Report
-* **Show Details** - Make the Account Details Grid visible, hide the Summary Grid
-* **Print Details** - Preview/Print Details of Account
+### Search Member
+When clicked, a Search Member Form will be displayed allowing you to select a member either by typing the `MemberCode` or `MemberName` in the Keyword. When you have successfully selected a member, Account Verifier - SL will execute some database command to retrieve the transactions he/she has made and refresh the form. The collected information will be displayed in the Summary Grid.
+
+### Member Info
+When clicked, a read-only version of the Member Information Form will be displayed. This allows you to view the more detailed information about the member.
+
+### Show Summary
+When clicked, the Summary Grid will be visible, hiding the Details Grid. This also enable buttons related to account summary and disable buttons related to account details.
+
+### Print Summary
+When clicked, loads a preview of the Summary of Accounts report.
+
+### Show Details
+When clicked, the Details Grid will be visible, hiding the Summary Grid. This also enable buttons related to account details and disable buttons related to account summary.
+
+### Print Details
+When clicked, loads a preview of the Details of Account report.
+
+### Savings Deposit
+When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module), allowing you to post a savings deposit transaction. The last OR number available for the current user (Teller in this scenario) is provided to speed up transaction.
+
 * **Savings Deposit** - Shows **Savings Deposit Form**
 * **Withdrawal** - Shows the **Posting Withdrawal Form**
 * **Time Deposit** - Shows the **Time Deposit Form**
