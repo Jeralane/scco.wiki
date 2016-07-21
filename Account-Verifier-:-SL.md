@@ -34,7 +34,7 @@ When clicked, the Details Grid will be visible, hiding the Summary Grid. This al
 When clicked, loads a preview of the Details of Account report.
 
 ### Savings Deposit
-When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module), allowing you to post a savings deposit transaction. An OR number is provided to speed up transaction.
+When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wiki/Savings-Deposit-Module), allowing you to post a savings deposit transaction. An OR number is provided to speed up transaction. If the current member has no existing savings deposit account, a message will be displayed asking you if you want to use the [Teller and Collector](https://github.com/Jeralane/scco/wiki/Teller-and-Collector) module.
 
 ### Withdrawal
 When clicked, shows the [Posting Withdrawal Form](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal-Module). This button will only be enabled if the selected account is a Savings Deposit account. See also [How to set Savings Deposit accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts).
@@ -55,3 +55,4 @@ When clicked, shows the [Posting Withdrawal Form](https://github.com/Jeralane/sc
 ## See Also
 * [Chart of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
 * [How to make an account visible in the Account Verifier](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-make-an-account-visible-in-the-account-verifier)
+* [How to set Savings Deposit Accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts)
