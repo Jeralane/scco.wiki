@@ -1,4 +1,4 @@
-### Data
+## Data
 Chart of Accounts information are kept in the `chart` table. The following describe the columns:
 
 * `ID` - Unique identifier
@@ -26,7 +26,7 @@ Chart of Accounts information are kept in the `chart` table. The following descr
   * SC - Share Capital
   * FPS - Fines, Penalties, Surcharges
 
-### Form
+## User Interface
 **Subsidiary Accounts Management Form** is accessible via [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup). The following describes the actions:
 * Add - Add new account
 * Edit - Edit an existing account
