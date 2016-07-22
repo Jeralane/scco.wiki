@@ -14,7 +14,8 @@ The Summary Grid is initially displayed or when [Show Summary](#show-summary) bu
 The Details Grid is displayed or when [Show Details](#show-details) button is clicked or when you double-click an item in the Summary Grid. This DataGrid displays the detailed transaction of an account related to current member. Double-clicking an item with details will load a module related to that account.
 
 ## Control Panel
-The sidebar is a control panel for this module. The following describe the buttons and their respective features:
+The Control Panel are the buttons located on the right side of the Main Menu Form. The following describe the features of each buttons:
+
 ### Search Member
 When clicked, a Search Member Form will be displayed allowing you to select a member either by typing the `MemberCode` or `MemberName` in the Keyword. When you have successfully selected a member, Account Verifier - SL will execute some database command to retrieve the transactions he/she has made and refresh the form. The collected information will be displayed in the Summary Grid.
 
