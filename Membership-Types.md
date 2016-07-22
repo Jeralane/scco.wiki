@@ -1,4 +1,4 @@
-### Table
+### Data
 Membership Types information are kept in the `membership_types` table. The following describe the columns:
 
 * `ID` - Unique identifier
