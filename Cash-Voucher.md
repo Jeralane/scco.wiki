@@ -32,4 +32,16 @@ Increment the current Cash Voucher Number with 1 then refresh the details grid.
 Saves the current entries to the database.
 
 ### Delete
-Delete all the entries in the current voucher. NOTE: You may delete a single entry by selecting that from the details grid and press the `Delete` key
+Delete all the entries in the current voucher. NOTE: You may delete a single entry by selecting it from the details grid and press the `Delete` key
+
+### Cancelled
+Marks the current Cash Voucher as cancelled.
+
+### Print
+Loads the report viewer for Cash Voucher
+
+### Report
+Loads the [Voucher Report Form](https://github.com/Jeralane/scco/wiki/Voucher-Report) allowing you to print specific reports related to Cash Voucher
+
+
+
