@@ -1,4 +1,4 @@
-### Table
+### Data
 Branches information are kept in the `branches` table. The following describe the columns:
 
 * `ID` - Unique identifier
