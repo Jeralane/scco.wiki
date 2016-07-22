@@ -23,7 +23,6 @@ This grid display the following information
 * Debit - Amount being debited
 * Credit - Amount being credited
 * Check No - Check Number
-* WS No - Withdrawal Slip Number
 
 ### Summary
 * Total Debit
