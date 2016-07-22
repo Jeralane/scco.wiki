@@ -17,7 +17,7 @@ The Details Grid is displayed or when [Show Details](#show-details) button is cl
 The Control Panel are the buttons located on the right side of the Main Menu Form. The following describe the features of each buttons:
 
 ### Search Member
-When clicked, a Search Member Form will be displayed allowing you to select a member either by typing the `MemberCode` or `MemberName` in the Keyword. When you have successfully selected a member, Account Verifier - SL will execute some database command to retrieve the transactions he/she has made and refresh the form. The collected information will be displayed in the Summary Grid.
+When clicked, a Search Member Form will be displayed allowing you to select a member either by typing the `MemberCode` or `MemberName` in the Keyword. When you have successfully selected a member, Account Verifier - SL will execute some database command to retrieve the transactions he/she has made. The collected information will be displayed in the Summary Grid.
 
 ### Member Info
 When clicked, a read-only version of the Member Information Form will be displayed. This allows you to view the more detailed information about the member.
@@ -49,25 +49,25 @@ This button is disabled by default. You must be in Account Details of a Time Dep
   * [Time Deposit Summary Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Summary-Module) - shows when the selected item is the latest Time Deposit detail 
 
 ### Loan Application
-`Loading, please wait...`
+This button will load the [Loan Application Form](https://github.com/Jeralane/scco/wiki/Loan-Application-Form). This button is only enabled for member that has privileges to apply loan products.
 
 ### Special Loans
-`Loading, please wait...`
+This button will load the [Special Loans Form](https://github.com/Jeralane/scco/wiki/Special-Loans-Form). This button is only enabled for member that has privileges to apply special loan products.
 
 ### Loan Details
-`Loading, please wait...`
+This button will load the [Loan Details Form](https://github.com/Jeralane/scco/wiki/Loans-Details-Form) if the currently selected item in the Details Grid has a `LOAN_AMT`.
 
 ### Fines/Rebate
-`Loading, please wait...`
+This button will load the [Fines/Rebate Calculator Form](https://github.com/Jeralane/scco/wiki/Fines-Rebate-Calculator-Form). The computation is based on your Transaction Date settings.
 
 ### Makers
-`Loading, please wait...`
+When clicked, loads a preview of the Makers Report.
 
 ### Co-Makers
-`Loading, please wait...`
+When clicked, loads a preview of the Co-Makers Report.
 
 ### Official Receipt
-`Loading, please wait...`
+This button will load the [Teller and Collector Form](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Form). The computation is based on your Transaction Date settings.
 
 
 ## See Also
