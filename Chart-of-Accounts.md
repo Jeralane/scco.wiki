@@ -1,4 +1,4 @@
-### Table
+### Data
 Chart of Accounts information are kept in the `chart` table. The following describe the columns:
 
 * `ID` - Unique identifier
