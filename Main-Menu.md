@@ -20,7 +20,7 @@ The sidebar provides the quick access to the main features of the Accounting Sys
 - [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup) - A feature dedicated for configuring many different settings that help Accounting System perform as required
 - [Administrator](https://github.com/Jeralane/scco/wiki/Administrator) - A feature for advanced users
 
-## User and Transaction Date
+## Transaction Date and User
 Located at the lower right of the Main Menu, the following information also has special tasks:
-* Logged User - The name of the user currently logged-in. Double-click to replace password
 * Transaction Date - The posting or filter date for the current user. Double-click to select different transaction date.
+* Logged User - The name of the user currently logged-in. Double-click to replace password
