@@ -12,7 +12,7 @@
 - [Official Receipts](https://github.com/Jeralane/scco/wiki/Official-Receipts)
 - [Journal Voucher](https://github.com/Jeralane/scco/wiki/Journal-Voucher)
 - [Cash Voucher](https://github.com/Jeralane/scco/wiki/Cash-Voucher)
-- [Teller and Collector](https://github.com/Jeralane/scco/wiki/Teller-and-Collector)
+- [Teller and Collector](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Module)
 - [General Ledger Reports](https://github.com/Jeralane/scco/wiki/General-Ledger-Reports)
 - [Other Reports](https://github.com/Jeralane/scco/wiki/Other-Reports)
 - [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup)
