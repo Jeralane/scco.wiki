@@ -67,7 +67,7 @@ When clicked, loads a preview of the Makers Report.
 When clicked, loads a preview of the Co-Makers Report.
 
 ### Official Receipt
-This button will load the [Teller and Collector Form](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Form). The computation is based on your Transaction Date settings.
+This button will load the [Teller and Collector Form](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Form).
 
 
 ## See Also
