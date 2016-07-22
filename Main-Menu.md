@@ -1,12 +1,12 @@
 The Main Menu is the startup screen provided to you once you were granted access.
 
-## Header
+## Basic Information
 The header portion of the Main Menu Form contains some of the informative details.
 * Cooperative Information - Displays the Cooperative Name and Logo
 * Accounting System Version - Displays the version of the Accounting System you are using. Double-click this label to load the Project Information Form with a Help button that directs to this wiki.
 * Branch and Year - This information is also related to the database you are connected
 
-## Sidebar
+## Access to Main Feature
 The sidebar provides the quick access to the main features of the Accounting System
 - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information) - Manage Member Information
 - [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL) - Member's account verification module
@@ -20,7 +20,7 @@ The sidebar provides the quick access to the main features of the Accounting Sys
 - [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup) - A feature dedicated for configuring many different settings that help Accounting System perform as required
 - [Administrator](https://github.com/Jeralane/scco/wiki/Administrator) - A feature for advanced users
 
-## Right Footer
+## User and Transaction Date
 Located at the lower right of the Main Menu, the following information also has special tasks:
 * Logged User - The name of the user currently logged-in. Double-click to replace password
 * Transaction Date - The posting or filter date for the current user. Double-click to select different transaction date.
