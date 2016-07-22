@@ -1,4 +1,4 @@
-### Table
+### Data
 Classifications information are kept in the `classifications` table. The following describe the columns:
 
 * `ID` - Unique identifier
