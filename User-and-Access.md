@@ -1,4 +1,4 @@
-### Data
+## Data
 User and Access information are kept in the `secure` table. The following describe the columns:
 
 * `ID` - Unique identifier
@@ -20,8 +20,7 @@ User and Access information are kept in the `secure` table. The following descri
 * `MODULE16` - Loan Accounts Manager access
 * `MODULE31` - Member Information module access
 
-
-### Form
+## User Interface
 **User and Access Form** is accessible via [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup). The following describes the actions:
 * Add - Add new user
 * Edit - Edit an existing user's information and access
