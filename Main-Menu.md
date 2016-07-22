@@ -3,7 +3,7 @@ The Main Menu is the startup screen provided to you once you were granted access
 ## Header
 The header portion of the Main Menu Form contains some of the informative details.
 * Cooperative Information - Displays the Cooperative Name and Logo
-* Accounting System Version - Displays the version of the Accounting System you are using
+* Accounting System Version - Displays the version of the Accounting System you are using. Double-click this label to load the Project Information Form with a Help button that directs to this wiki.
 * Branch and Year - This information is also related to the database you are connected
 
 ## Sidebar
