@@ -3,7 +3,7 @@ This module allows user to save Cash Voucher transactions.
 ## Data
 The data are kept in the `cv` table.
 
-## Form
+## User Interface
 
 ### CV No.
 This field displays the Cash Voucher Number. This also facilitates searching transactions based on Cash Voucher Number
