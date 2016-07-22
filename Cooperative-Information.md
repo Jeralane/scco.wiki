@@ -10,5 +10,5 @@ Cooperative Information are kept in the `company` table. The following describe 
 * `Description2` - Additional Info like achievements, awards, etc
 * `CompanyCode` - Member Information `MemberCode`
 
-## Form
+## User Interface
 The Cooperative Information Form provides a way for updating the data. It is available in [Initial Setup Feature](https://github.com/Jeralane/scco/wiki/Initial-Setup).
