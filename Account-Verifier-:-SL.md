@@ -41,24 +41,24 @@ When clicked, shows a [Savings Deposit Form](https://github.com/Jeralane/scco/wi
 When clicked, shows the [Posting Withdrawal Form](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal-Module). This button will only be enabled if the selected account is a Savings Deposit account. See also [How to set Savings Deposit accounts](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions#how-to-set-savings-deposit-accounts).
 
 ### Time Deposit
-When clicked, shows the [Time Deposit Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Module). This form facilitates posting of Time Deposit transactions
+When clicked, shows the [Time Deposit Module](https://github.com/Jeralane/scco/wiki/Time-Deposit-Module). This form facilitates posting of Time Deposit transactions
 
 ### TD Details
 This button is disabled by default. You must be in Account Details of a Time Deposit account to enable this button. Either of these two modules may display:
-  * [Time Deposit Details Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Details-Module) - shows when selected item is a previous Time Deposit detail
-  * [Time Deposit Summary Form](https://github.com/Jeralane/scco/wiki/Time-Deposit-Summary-Module) - shows when the selected item is the latest Time Deposit detail 
+  * [Time Deposit Details Module](https://github.com/Jeralane/scco/wiki/Time-Deposit-Details-Module) - shows when selected item is a previous Time Deposit detail
+  * [Time Deposit Summary Module](https://github.com/Jeralane/scco/wiki/Time-Deposit-Summary-Module) - shows when the selected item is the latest Time Deposit detail 
 
 ### Loan Application
-This button will load the [Loan Application Form](https://github.com/Jeralane/scco/wiki/Loan-Application-Form). This button is only enabled for member that has privileges to apply loan products.
+This button will load the [Loan Application Module](https://github.com/Jeralane/scco/wiki/Loan-Application-Module). This button is only enabled for member that has privileges to apply loan products.
 
 ### Special Loans
-This button will load the [Special Loans Form](https://github.com/Jeralane/scco/wiki/Special-Loans-Form). This button is only enabled for member that has privileges to apply special loan products.
+This button will load the [Special Loans Module](https://github.com/Jeralane/scco/wiki/Special-Loans-Module). This button is only enabled for member that has privileges to apply special loan products.
 
 ### Loan Details
-This button will load the [Loan Details Form](https://github.com/Jeralane/scco/wiki/Loans-Details-Form) if the currently selected item in the Details Grid has a `LOAN_AMT`.
+This button will load the [Loan Details Module](https://github.com/Jeralane/scco/wiki/Loans-Details-Module) if the currently selected item in the Details Grid has a `LOAN_AMT`.
 
 ### Fines/Rebate
-This button will load the [Fines/Rebate Calculator Form](https://github.com/Jeralane/scco/wiki/Fines-Rebate-Calculator-Form). The computation is based on your Transaction Date settings.
+This button will load the [Fines/Rebate Calculator Module](https://github.com/Jeralane/scco/wiki/Fines-Rebate-Calculator-Module). The computation is based on your Transaction Date settings.
 
 ### Makers
 When clicked, loads a preview of the Makers Report.
@@ -67,7 +67,7 @@ When clicked, loads a preview of the Makers Report.
 When clicked, loads a preview of the Co-Makers Report.
 
 ### Official Receipt
-This button will load the [Teller and Collector Form](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Form).
+This button will load the [Teller and Collector Module](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Module).
 
 
 ## See Also
