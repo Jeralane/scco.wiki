@@ -1,4 +1,4 @@
-### Table
+### Data
 User and Access information are kept in the `secure` table. The following describe the columns:
 
 * `ID` - Unique identifier
