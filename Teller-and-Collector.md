@@ -71,4 +71,4 @@ Shows the Daily Collection Report - Summary
 Allows you to enter Time Deposit details. This form will not load if it doesn't find a Time Deposit Accounts in the particaulars.
 
 ### Skip Automation
-When checked, this form will display the next OR number after clicked the Save/New button.
+When checked, this form will display the next OR number after the Save/New button has been clicked.
