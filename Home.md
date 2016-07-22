@@ -4,22 +4,22 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 ##Overview
 
 ### Record Management
-* [Cooperative Information](https://github.com/Jeralane/scco/wiki/Cooperative-Information)
-* [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
-* [Chart Of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
-* [User and Access](https://github.com/Jeralane/scco/wiki/User-and-Access)
-* [Branches](https://github.com/Jeralane/scco/wiki/Branches)
-* [Departments](https://github.com/Jeralane/scco/wiki/Departments)
-* [Collectors](https://github.com/Jeralane/scco/wiki/Collectors)
-* [Area of Operation](https://github.com/Jeralane/scco/wiki/Area of Operation)
-* [Membership Types](https://github.com/Jeralane/scco/wiki/Membership-Types)
-* [Member Classification](https://github.com/Jeralane/scco/wiki/Member Classification)
+* [Cooperative Information](https://github.com/Jeralane/scco/wiki/Cooperative-Information-Module)
+* [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information-Module)
+* [Chart Of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts-Module)
+* [User and Access](https://github.com/Jeralane/scco/wiki/User-and-Access-Module)
+* [Branches](https://github.com/Jeralane/scco/wiki/Branches-Module)
+* [Departments](https://github.com/Jeralane/scco/wiki/Departments-Module)
+* [Collectors](https://github.com/Jeralane/scco/wiki/Collectors-Module)
+* [Area of Operation](https://github.com/Jeralane/scco/wiki/Area-of-Operation-Module)
+* [Membership Types](https://github.com/Jeralane/scco/wiki/Membership-Types-Module)
+* [Member Classification](https://github.com/Jeralane/scco/wiki/Member-Classification-Module)
 
 ### Transaction Posting
-* Cash Voucher
-* Journal Voucher
-* Official Receipt
-* Teller-Collector
+* [Cash Voucher](https://github.com/Jeralane/scco/wiki/Cash-Voucher-Module)
+* [Journal Voucher](https://github.com/Jeralane/scco/wiki/Journal-Voucher-Module)
+* [Official Receipt](https://github.com/Jeralane/scco/wiki/Official-Receipt-Module)
+* [Teller-Collector](https://github.com/Jeralane/scco/wiki/Teller-Collector-Module)
 
 ### Loan Receivables
 * Loan Products Management
