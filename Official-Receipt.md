@@ -6,7 +6,7 @@ The data are kept in the `or` table.
 ## User Interface
 
 ### OR No.
-This field displays the Journal Voucher Number. This also facilitates searching transactions based on Journal Voucher Number
+This field displays the Official Receipt Number. This also facilitates searching transactions based on Official Receipt Number
 
 ### Entry Date
 This is a read-only field that displays the date when the transaction was posted
@@ -15,7 +15,7 @@ This is a read-only field that displays the date when the transaction was posted
 The collector name posted the transaction
 
 ### Record Count
-Displays how many items the current Journal Voucher has
+Displays how many items the current Official Receipt has
 
 ### Details Grid
 This grid display the following information
@@ -33,7 +33,7 @@ This grid display the following information
 * Difference - visible if Total Debit and Total Credit are not equal
 
 ### New
-Increment the current Journal Voucher Number with 1 then refresh the details grid.
+Increment the current Official Receipt Number with 1 then refresh the details grid.
 
 ### Save
 Saves the current entries to the database.
@@ -42,13 +42,13 @@ Saves the current entries to the database.
 Delete all the entries in the current voucher. NOTE: You may delete a single entry by selecting it from the details grid and press the `Delete` key
 
 ### Cancelled
-Marks the current Journal Voucher as cancelled.
+Marks the current Official Receipt as cancelled.
 
 ### Print
-Loads the report viewer for Journal Voucher
+Loads the report viewer for Official Receipt
 
 ### Report
-Loads the [Voucher Report Form](https://github.com/Jeralane/scco/wiki/Voucher-Report) allowing you to print specific reports related to Journal Voucher
+Loads the [Voucher Report Form](https://github.com/Jeralane/scco/wiki/Voucher-Report) allowing you to print specific reports related to Official Receipt
 
 ### Help
 Opens the help information related to this module. NOTE: You must be connected to the internet
