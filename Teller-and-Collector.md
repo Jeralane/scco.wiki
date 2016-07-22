@@ -47,9 +47,30 @@ Navigate to the first OR number
 Navigate to last OR nuber
 
 ### Print
-### Cancel
+Shows the OR validation
+
+### Denomination
+Allows you to enter the cash and check denomination 
+
+### Cancelled
+Marks the current OR as cancelled
 
 ### Delete
+Deletes the current OR
 
+### Close
+Close this form
+
+### DCR - Details
+Shows the Daily Collection Report - Details
+
+### DCR - Summary
+Shows the Daily Collection Report - Summary
+
+### TD Details
+Allows you to enter Time Deposit details. This form will not load if it doesn't find a Time Deposit Accounts in the particaulars.
+
+### Skip Automation
+When checked, this form will display the next OR number after clicked the Save/New button.
 
 
