@@ -25,6 +25,11 @@ This grid display the following information
 * Check No - Check Number
 * WS No - Withdrawal Slip Number
 
+### Summary
+* Total Debit
+* Total Credit
+* Warning message if Total Debit and Total Credit are not equal
+
 ### New
 Increment the current Cash Voucher Number with 1 then refresh the details grid.
 
@@ -43,5 +48,34 @@ Loads the report viewer for Cash Voucher
 ### Report
 Loads the [Voucher Report Form](https://github.com/Jeralane/scco/wiki/Voucher-Report) allowing you to print specific reports related to Cash Voucher
 
+### Help
+Opens the help information related to this module. NOTE: You must be connected to the internet
+
+### Explanation
+Loads the Voucher Explanation Form that contains information about the current transaction
+
+### Previous
+Navigate to previous voucher
+
+### Next
+Navigate to next voucher
+
+### First
+Navigate to first voucher
+
+### Last
+Navigate to last voucher
+
+### Loan Details
+Loads the Loan Details Form. NOTE: Selected item must be of type Loan Account and has a Loan Amount
+
+### TD Details
+Loads the Time Deposit Details Form. NOTE: Selected item must be of type Time Deposit Account
+
+### Check
+`Loading, please wait...`
+
+### Amount In Words
+Updates the Amount In Words of the current voucher based on the Debit or Credit Amount of the selected item.
 
 
