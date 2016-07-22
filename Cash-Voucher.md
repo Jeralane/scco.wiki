@@ -28,7 +28,7 @@ This grid display the following information
 ### Summary
 * Total Debit
 * Total Credit
-* Warning message if Total Debit and Total Credit are not equal
+* Difference - visible if Total Debit and Total Credit are not equal
 
 ### New
 Increment the current Cash Voucher Number with 1 then refresh the details grid.
@@ -72,10 +72,9 @@ Loads the Loan Details Form. NOTE: Selected item must be of type Loan Account an
 ### TD Details
 Loads the Time Deposit Details Form. NOTE: Selected item must be of type Time Deposit Account
 
-### Check
-`Loading, please wait...`
-
 ### Amount In Words
 Updates the Amount In Words of the current voucher based on the Debit or Credit Amount of the selected item.
 
+## See Also
+* Debit and Credit not equal
 
