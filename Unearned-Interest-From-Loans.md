@@ -1,7 +1,10 @@
 ## Summary
-Allows you to ....
+Gets the monthly amortization of "Unearned Interest from Loans" per current or non-settled loan. Then it will be posted in a Journal Voucher:
+* Debit: Unearned Interest
+* Credit - Interest on Loan / Miscellaneous Income if Associate Member
 
 ## User Interface
+
 ### Details Grid
 Display a list of members and their applied loans subject for processing.
 * Flag - when checked, will process that record, otherwise ignore it.
