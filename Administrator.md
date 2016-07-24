@@ -18,7 +18,7 @@ Loads the Members Images Management Form which allows you to backup and restore 
   * `\\Server IP\Images Folder\CONTACTS\IMAGES`
 
 ### Update Beginning Balance
-Loads the Update Beginning Balance Form which allows you to update Subsidiary Ledger 
+Loads the [Update Beginning Balance Form](https://github.com/Jeralane/scco/wiki/Update-Beginning-Balance) which allows you to update Subsidiary Ledger and/or General Ledger beginning balance.
 
 ### Unearned Interest from Loans
 
