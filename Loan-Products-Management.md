@@ -14,7 +14,7 @@ Information in the Loan Products Maintenance is kept in the `loan_products` tabl
 * `MaximumLoanableAmount` - Maximum amount the loan can provide
 * `ShareRetentionRate` - Share Retention rate
 
-loan_products has associate tables. These are:
+`loan_products` has associate tables. These are:
 
 `loan_charges` - this table contains records for loan charges
 * `ID` - Unique identifier
