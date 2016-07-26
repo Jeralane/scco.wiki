@@ -22,7 +22,7 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * [Teller and Collector](https://github.com/Jeralane/scco/wiki/Teller-and-Collector)
 
 ### Loan Receivables
-* Loan Products Management
+* [Loan Products Management](https://github.com/Jeralane/scco/wiki/Loan-Products-Management)
 * Configuration for Special Loans
 * Loan Application Module
 * Paid-Interest and Add-On Loan Reconstruction
