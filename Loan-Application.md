@@ -1,4 +1,4 @@
-Loan Application Module facilitates loan application based on some configuration initially set in the [Loan Products](https://github.com/Jeralane/scco/wiki/Loan-Products-Management) module. This module is accessible via [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
+Loan Application Module facilitates new loan processing based on some configuration initially set in the [Loan Products](https://github.com/Jeralane/scco/wiki/Loan-Products-Management) module. This module is accessible via [Account Verifier - SL](https://github.com/Jeralane/scco/wiki/Account-Verifier-:-SL)
 
 ## User Interface
 
