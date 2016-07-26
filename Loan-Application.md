@@ -29,4 +29,4 @@ Here displays the required information needed by the application to generate sch
 Loads a schedule of payment report
 
 ### Loan Computation button
-Loans the Loan Computation Form allowing you to enter additional charges or deductions and then post the entries in Cash Voucher
+Loads the [Loan Computation Form](https://github.com/Jeralane/scco/wiki/Loan-Computation) allowing you to enter additional charges or deductions and then post the entries in Cash Voucher
