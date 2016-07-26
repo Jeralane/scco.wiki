@@ -25,7 +25,7 @@ SCCO Accounting System v2 is a double-entry accounting system written in C# and 
 * [Loan Products Management](https://github.com/Jeralane/scco/wiki/Loan-Products-Management)
 * Configuration for Special Loans
 * [Loan Application Module](https://github.com/Jeralane/scco/wiki/Loan-Application)
-* Paid-Interest and Add-On Loan Reconstruction
+* [Paid-Interest and Add-On Loan Reconstruction](https://github.com/Jeralane/scco/wiki/Loan-Reconstruction)
 
 ### Savings Deposit
 * Easily manage transactions using [Savings Deposit](https://github.com/Jeralane/scco/wiki/Savings-Deposit) and [Withdrawal Module](https://github.com/Jeralane/scco/wiki/Savings-Withdrawal).
