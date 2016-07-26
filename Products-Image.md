@@ -1,4 +1,5 @@
-This module allows you add an icon for a certain products
+## Summary
+Allows you add an icon for a certain products
 
 ## Data
 The information in this module are kept in the `image_products` table. The following describe the columns:
