@@ -48,4 +48,4 @@ Tries to recalculate charges and deduction, and updates loan details
 Loads the Post Journal Voucher Form which allows you to post the loan reconstruction details in a Journal Voucher.
 
 ## Add-On Interest Loan Reconstruction
-This module is very much similar to Paid-Interest Loan Reconstruction except that it does not check for any payment. It automatically assumes that the end balance of the loan is the amount to be reconstructed. It does not require an OR number. Upon posting, the Charges and Deductions are to the loan (computation is still based on the loan amount)
+This module is very much similar to Paid-Interest Loan Reconstruction except that it does not check for any payment. It automatically assumes that the end balance of the loan is the amount to be reconstructed. It does not require an OR number. Upon posting, the Charges and Deductions are added to the loan (computation is still based on the loan amount)
