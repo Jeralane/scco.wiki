@@ -15,6 +15,7 @@ Information in the Loan Products Maintenance is kept in the `loan_products` tabl
 * `ShareRetentionRate` - Share Retention rate
 
 loan_products has associate tables. These are:
+
 `loan_charges` - this table contains records for loan charges
 * `ID` - Unique identifier
 * `LoanProductId` - Unique identifier of the the LoanProduct
