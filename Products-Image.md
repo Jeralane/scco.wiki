@@ -7,7 +7,7 @@ The information in this module are kept in the `image_products` table. The follo
 * `Image` - the image (png, bmp, jpg) that will be used as icon for this product
 
 ## User Interface
-The [Products Image Form] allows you to manage `image_products` records. This form is accessible via [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup)
+The Products Image Form allows you to manage `image_products` records. This form is accessible via [Initial Setup](https://github.com/Jeralane/scco/wiki/Initial-Setup)
 
 ### Search Box
 Allows you to filter items displayed in the Products List by entering the Account Code
