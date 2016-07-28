@@ -24,10 +24,12 @@ Loads the [Update Beginning Balance Form](https://github.com/Jeralane/scco/wiki/
 Loads the [Unearned Interest From Loans Form](https://github.com/Jeralane/scco/wiki/Unearned-Interest-From-Loans) which allows you to post the monthly interest amortization of each active loans.
 
 ### Interest on Savings Deposit
-Loads the [Interest on Savings Deposit Posting Form](https://github.com/Jeralane/scco/wiki/Interest-on-Savings-Deposit-Posting) which allows you to post the monthly interest amortization of each active loans.
+Loads the [Interest on Savings Deposit Posting Form](https://github.com/Jeralane/scco/wiki/Interest-on-Savings-Deposit-Posting) which allows you to post the savings deposit interest.
 
 ### Dividend Distribution
+Loads the [Dividend Distribution Form](https://github.com/Jeralane/scco/wiki/Dividend-Distribution) which allows you to post the regular members dividend.
 
 ### Patronage Refund
+Loads the [Patronage Refund Form](https://github.com/Jeralane/scco/wiki/Patronage-Refund) which allows you to post distributed amount based on members' patronage.
 
 ### Financial Report Condition
