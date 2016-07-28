@@ -6,16 +6,16 @@ This module is primarily intended for Teller and Collectors posting their OR tra
 This field allows you to enter OR number. When this field lost focus event is triggered, the form will query the database to look for a `or` records that matches the OR number entered. The collected data will be displayed in the form.
 
 ### Date
-This is a read-only field that display the OR date. This automatically sets to user's transaction date if there is no record has been found.
+A read-only field that display the OR date. This automatically sets to user's transaction date if there is no record has been found.
 
 ### Code
-This is the `MemberCode` of the member. Press `CTRL+F1` to load the Search Member Form.
+`MemberCode`. Press `CTRL+F1` to load the Search Member Form.
 
 ### Name
-This is the `MemberName` of the member.
+`MemberName`.
 
 ### Collector
-This display the name of the collector or teller who posted the OR transaction. This automatically sets to current user's `CollectorName` if there is no records has been found.
+Displays the name of the collector or teller who posted the OR transaction. This automatically sets to current user's `CollectorName` if there are no records found for current OR Number.
 
 ### Particulars
 This area allows you to enter itemized transactions
