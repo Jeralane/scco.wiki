@@ -15,7 +15,7 @@ Loads the Members Images Management Form which allows you to backup and restore 
 * Images Folder - this is the **Shared Folder Name** that is available in the network. Click the Browse button to search for a shared folder in your network and then click Apply to save your settings
 * Backup Folder - this is the location where you want to backup the Photos and Signatures of members. Click the Browse button to locate for a backup folder and then click Backup to copy the images in the backup folder.
 * Restore Folder - this is the full path of the Images Folder where the Photos and Signatures of members are located. Below describe the parts of the full path:
-  * `\\Server IP\Images Folder\CONTACTS\IMAGES`
+  * `\\Server IP\SharedFolder\CONTACTS\IMAGES`
 
 ### Update Beginning Balance
 Loads the [Update Beginning Balance Form](https://github.com/Jeralane/scco/wiki/Update-Beginning-Balance) which allows you to update Subsidiary Ledger and/or General Ledger beginning balance.
