@@ -67,7 +67,7 @@ When clicked, loads a preview of the Makers Report.
 When clicked, loads a preview of the Co-Makers Report.
 
 ### Official Receipt
-This button will load the [Teller and Collector Module](https://github.com/Jeralane/scco/wiki/Teller-and-Collector-Module).
+This button will load the [Teller and Collector Module](https://github.com/Jeralane/scco/wiki/Teller-and-Collector).
 
 
 ## See Also
