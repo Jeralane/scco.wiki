@@ -33,3 +33,5 @@ Loads the [Dividend Distribution Form](https://github.com/Jeralane/scco/wiki/Div
 Loads the [Patronage Refund Form](https://github.com/Jeralane/scco/wiki/Patronage-Refund) which allows you to post distributed amount based on members' patronage.
 
 ### Financial Report Condition
+Loads the [Financial Condition Report Configuration](https://github.com/Jeralane/scco/wiki/Financial-Condition-Report-Configuration) which allows you to modify the layout and content of Financial Report.
+NOTE: This feature may no longer be necessary because an improve and more easy to use Financial Report has been added in [General Ledger Reports](https://github.com/Jeralane/scco/wiki/General-Ledger-Reports).
