@@ -3,13 +3,16 @@
 Click the add button (plus icon) located on the upper right of the form to load the [Member Validation Form](#member-validation). If the Member Validation Form succeeds, the `MemberCode` and `MemberName` will be displayed. You may also provide General Information, Contact Information, Work and Finances and Membership Information of the new member before saving.
 
 ### Search Existing Member
-Click the search button (magnifier icon) located on the upper right of the form to load the [Member Search Form](#search-member-form). If you have successfully selected an existing member, the information related to that member will be displayed.
+Click the Search button (magnifier icon) located on the upper right of the form to load the [Member Search Form](#search-member-form). If you have successfully selected an existing member, the information related to that member will be displayed.
 
 ### Saving or Updating Member
-Click the save button (check icon) located on the upper right of the form to save the changes you have made to the currently selected member.
+Click the Save button (check icon) located on the upper right of the form to save the changes you have made to the currently selected member.
 
 ### Deleting a Member
-Click the delete button (minus icon) located on the upper right of the form to delete the currently selected member. WARNING: Transactions made by the current member may be lost so make precautions when performing this task.
+Click the Delete button (minus icon) located on the upper right of the form to delete the currently selected member. WARNING: Transactions made by the current member may be lost so make precautions when performing this task.
+
+### Printing Member Information sheet
+Click the Print button (printer icon) located on the upper right of the form to print the Member Information Sheet of the currently selected member.
 
 ## Members' Information Panel
 ### General Information
