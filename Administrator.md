@@ -24,6 +24,7 @@ Loads the [Update Beginning Balance Form](https://github.com/Jeralane/scco/wiki/
 Loads the [Unearned Interest From Loans Form](https://github.com/Jeralane/scco/wiki/Unearned-Interest-From-Loans) which allows you to post the monthly interest amortization of each active loans.
 
 ### Interest on Savings Deposit
+Loads the [Interest on Savings Deposit Posting Form](https://github.com/Jeralane/scco/wiki/Interest-on-Savings-Deposit-Posting) which allows you to post the monthly interest amortization of each active loans.
 
 ### Dividend Distribution
 
