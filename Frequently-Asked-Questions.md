@@ -22,5 +22,5 @@
 * Removing an account - select an item in the Time Deposit Accounts Form and click remove
 
 ### How to Unlock Voucher Records
-* By default, since v2.4.0 only transactions of the current date are editable. Previous transactions are locked.
+* Since the release of v2.4.0 (2018-03-05), only transactions of the current date are editable. Previous transactions are locked.
 * In some cases a record is needed to be modified, an admin user may unlock the record using [Record Unlocker and Token Generator](https://github.com/Jeralane/scco/wiki/Record-Unlocker-and-Token-Generator).
