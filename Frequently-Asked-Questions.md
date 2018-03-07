@@ -20,3 +20,7 @@
 * Click **Time Deposit Accounts** button. This will load the Time Deposit Accounts Form
 * Adding an account - Click Add and search for the account you want to be added
 * Removing an account - select an item in the Time Deposit Accounts Form and click remove
+
+### How to Unlock Voucher Records
+* By default, since v2.4.0 only transactions of the current date are editable. Previous transactions are locked.
+* In some cases a record is needed to be modified, an admin user may unlock the record using [Record Unlocker and Token Generator](https://github.com/Jeralane/scco/wiki/Record-Unlocker-and-Token-Generator).
