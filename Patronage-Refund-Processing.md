@@ -58,4 +58,4 @@ Next step is to compare `Total Unearned Income` debited with Total Interest Inco
 * Otherwise, use whichever account is lower between `Unearned Income or (Interest Income From Loans + Miscellaneous Income)`, but provide a `WARN` in the log file for user to manually investigate or resolve it.
 
 ## Log File
-A log file is created for every processing done. It provide information why the member is entitled or not in the Patronage Refund distribution
+A log file is created for every processing done. It provides information why the member is entitled or not in the Patronage Refund distribution
