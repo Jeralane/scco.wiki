@@ -35,7 +35,7 @@ This feature has a settings that must be set first before it can perform correct
 This is where all the processing takes place. All validations and posting are perform in here.
 
 #### Validate Settings Provided
-After the user has entered all the required data, `AS` will check if all accounts do exist and all required data are provided.
+After the user has entered all the required data, this feature will check if all accounts do exist and all required data are provided.
 
 If all settings are valid, then the process will collect all members having Share Capital account.
 
