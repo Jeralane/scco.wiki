@@ -1,9 +1,9 @@
-# Patronage Refund Processing
+## Patronage Refund Processing
 This feature automates the distribution of Patronage Refund for Regular Members patronizing cooperative products.
 
-## Setting Up
+### Setting Up
 This feature has a settings that must be set first before it can perform correctly.
-### PatronageRefundProcessingSettings
+#### PatronageRefundProcessingSettings
 * `LoanReceivableCodes`
   - List of all Loan Receivable account code which are entitled for regular members.
   - Loans are which has Unearned Income amortization
@@ -31,15 +31,15 @@ This feature has a settings that must be set first before it can perform correct
 * `UseMiscellaneousIncome`
   - If set to `TRUE`, the process will use the combined totals of Interest Income From Loans and Miscellaneous Income and compare it with the debited Unearned Income per member.
   
-## Processing
+### Processing
 This is where all the processing takes place. All validations and posting are perform in here.
 
-### Validate Settings Provided
+#### Validate Settings Provided
 After the user has entered all the required data, `AS` will check if all accounts do exist and all required data are provided.
 
 If all settings are valid, then the process will collect all members having Share Capital account.
 
-### Check Members Share Capital
+#### Check Members Share Capital
 Share Capital is the most essential account of a member as it is the basis of his/her privileges and benefits. If the member does not meet the required `ShareCapitalRequiredMinimumBalance` at the last day of previous year, he/she is automatically not entitled for Patronage Refund.
 
 #### Check Loan Details
@@ -57,5 +57,5 @@ Next step is to compare `Total Unearned Income` debited with Total Interest Inco
 * `Unearned Income == (Interest Income From Loans + Miscellaneous Income)` -> use combined Interest Income From Loans and Miscellaneous Income
 * Otherwise, use whichever account is lower between `Unearned Income or (Interest Income From Loans + Miscellaneous Income)`, but provide a `WARN` in the log file for user to manually investigate or resolve it.
 
-## Log File
-A log file is created for every processing done. It provides information why the member is entitled or not in the Patronage Refund distribution
+### Log File
+A log file is created for every processing done. It provides information why the member is entitled or not in the Patronage Refund distribution. It is very useful to look at it after the processing is done.
