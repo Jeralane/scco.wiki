@@ -43,15 +43,15 @@ If all settings are valid, then the process will collect all members having Shar
 Share Capital is the most essential account of a member as it is the basis of his/her privileges and benefits. If the member does not meet the required `ShareCapitalRequiredMinimumBalance` at the last day of previous year, he/she is automatically not entitled for Patronage Refund.
 
 #### Check Loan Details
-To determine if a member does really patronizing the cooperative products, we must ensure that he has applied for any loan products for regular members. Member is automatically not entitled if he/she has no loans or all of his/her loans are overdue.
+This feature determine if a member does really patronizing the cooperative products. Member is automatically not entitled if he/she has no loans or all of his/her loans are overdue.
 
 #### Check Unearned Income
-Since Interest Income from Loans is being amortized, we must check if a member has an `Unearned Income` account. Member is automatically not entitled for Patronage Refund if he/she does not have this account.
+This feature check if member has an `Unearned Income` account. Member is automatically not entitled for Patronage Refund if he/she does not have this account.
 
 #### Collect Interest Income From Loans (and Miscellaneous Income) Per Member
-Interest Income From Loans is the basis of Patronage Refund processing. So we must collect member's Interest Income From Loans credit to his/her account. If `UseMiscellaneousIncome` is set to `TRUE`, will also collect the total Miscellaneous Income and will sum it with the Interest Income From Loans credited. (fix for previous Unearned Income Processing issue)
+Interest Income From Loans is the basis of Patronage Refund processing. This feature collect member's total Interest Income From Loans credited to his/her account. If `UseMiscellaneousIncome` is set to `TRUE`, it will also collect the total Miscellaneous Income and will sum it with the total Interest Income From Loans credited. (fix for previous Unearned Income Processing issue).
 
-Next step is to compare `Total Unearned Income` debited with Total Interest Income From Loans (plus `Total Unearned Income` `UseMiscellaneousIncome` is `TRUE`). If comparing these accounts show discrepancy, the account with lower balance will be used in the Patronage Refund computation.
+Next step is to compare `Total Unearned Income` debited with Total Interest Income From Loans (plus `Total Miscellaneous Income` if `UseMiscellaneousIncome` is `TRUE`). If there is a discrepancy comparing these accounts, the account with the lower balance will be used in the Patronage Refund computation.
 * `Unearned Income == Interest Income From Loans` -> use Interest Income From Loans
 * `Unearned Income == Miscellaneous Income` -> use Miscellaneous Income
 * `Unearned Income == (Interest Income From Loans + Miscellaneous Income)` -> use combined Interest Income From Loans and Miscellaneous Income
