@@ -30,7 +30,7 @@ Loads the [Interest on Savings Deposit Posting Form](https://github.com/Jeralane
 Loads the [Dividend Distribution Form](https://github.com/Jeralane/scco/wiki/Dividend-Distribution) which allows you to post the regular members dividend.
 
 ### Patronage Refund
-Loads the [Patronage Refund Form](https://github.com/Jeralane/scco/wiki/Patronage-Refund) which allows you to post distributed amount based on members' patronage.
+Loads the [Patronage Refund Processing](https://github.com/Jeralane/scco/wiki/Patronage-Refund-Processing) which allows you to post distributed amount based on members' patronage.
 
 ### Financial Report Condition
 Loads the [Financial Condition Report Configuration](https://github.com/Jeralane/scco/wiki/Financial-Condition-Report-Configuration) which allows you to modify the layout and content of Financial Report.
