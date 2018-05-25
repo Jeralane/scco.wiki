@@ -4,6 +4,7 @@
 - [Troubleshooting](https://github.com/Jeralane/scco/wiki/Troubleshooting)
 - [Main Menu](https://github.com/Jeralane/scco/wiki/Main-Menu)
 - [FAQs](https://github.com/Jeralane/scco/wiki/Frequently-Asked-Questions)
+- [Release Notes](https://github.com/Jeralane/scco/wiki/Release-Notes)
 
 ## Main Features
 - [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
