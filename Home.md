@@ -4,11 +4,11 @@ SCCO Accounting System v2 is a double-entry accounting system designed for use b
 
 ## Overview
 
-This page showcases some of the features of Accounting System v2. If you are a new user or want to explore this application, please proceed to [getting started](v2/getting-started.md).
+This page showcases some of the features of Accounting System v2. If you are a new user or want to explore this application, please proceed to [getting started](v2-getting-started).
 
 ### Record Management
 
--   [Cooperative Information](v2/cooperative-information)
+-   [Cooperative Information](v2-cooperative-information)
 -   [Member Information](https://github.com/Jeralane/scco/wiki/Member-Information)
 -   [Chart Of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts)
 -   [User and Access](https://github.com/Jeralane/scco/wiki/User-and-Access)

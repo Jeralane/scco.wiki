@@ -4,7 +4,7 @@ This page provides everything you need to know in able to use the Accounting Sys
 
 ### Launching the application
 
-In able to use the Accounting System v2, we need to open it. If you want to learn some tips in doing this, read the instructions [here](launch-programs-on-windows.md).
+In able to use the Accounting System v2, we need to open it. If you want to learn some tips in doing this, read the instructions [here](v2-launch-programs-on-windows.md).
 
 Basically, Accounting System v2 is installed by default in "C:\Program Files (x86)\SCCO Accounting System v2" but the Accounting System installer will provide a shortcut links in the Start Menu and optionally in Windows Desktop so we can easily access it. Just click the link to launch our application.
 
@@ -18,4 +18,4 @@ Enter your Login Name and Password on each data field provided. Once authenticat
 
 After the third consecutive failed attempt, the application will close. This is a simple security measures to make our user be careful in entering their credentials and also to avoid our database processing unnecessary load.
 
-> You may also check if you are using the latest version by checking the [release notes](../Release-Notes.md).
+> You may also check if you are using the latest version by checking the [release notes](Release-Notes.md).
