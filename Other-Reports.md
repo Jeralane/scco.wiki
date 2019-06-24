@@ -1,14 +1,30 @@
 ### Member Information Reports
-* Member List by Code
-* Member List by Name
+This module provides listing of members according to the following filter options:
+* Member List (All)
 * Member List by Gender
 * Member List by Civil Status
-* Member List (Member and Non-Member)
-* Damayan Member List (PTTK Member)
-* Member List by Age
+* Member List by Area
+* Member List by Classification
+* Members and Non-Members
+* PTTK (Damayan) Member List (PTTK Member)
+* Members by Age
+* Closed Accounts
+* All Details
+
+### Regular Member Information
+This module provides listing of members with share capital filtered according to the following options:
+* Member List (All)
+* Member List by Gender
+* Member List by Civil Status
+* Member List by Area
+* Member List by Classification
+* Members and Non-Members
+* PTTK (Damayan) Member List (PTTK Member)
+* Members by Age
+* Closed Accounts
 
 ### Schedule of Accounts Reports
-* This reports depends on the `SCODE` in the [Chart of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts). You may have up to 10 groups of accounts and can be sorted either by Member Code or Member Name. The default reports are as follows:
+* This module provides listing of accounts and ending balances. Reports depend on the `SCODE` in the [Chart of Accounts](https://github.com/Jeralane/scco/wiki/Chart-of-Accounts). You may have up to 10 groups of accounts and can be sorted either by Member Code or Member Name. The default reports are as follows:
   * Schedule 1 - Schedule of Accounts with `SCODE = 1`
   * Schedule 2 - Schedule of Accounts with `SCODE = 2`
   * Schedule 3 - Schedule of Accounts with `SCODE = 3`
@@ -22,15 +38,29 @@
 * Schedule buttons are labeled according to the parent account. Setting buttons allows you to manage accounts per schedule code.
 
 ### Loan Reports
-* Schedule of Loans
+This module provides reports based on the loan releases and loan details.
+* Loan Released
+  * as of
+  * for the month
 * Aging of Loans
-* Loan Releases - Detailed
-* Loan Releases - Summary
-* Non-performing Loans
+  * current
+  * overdue
+* ~~Delay and Overdue (PAR)~~
+* Expected Collection
 
 ### Loan Notices
+This module provide loan notices which can be printed and delivered to borrowers and co-makers
 * Non-performing Loans
 * Loans Near Maturity
 * Overdue Loans
 * Non-responsive Overdue Loans
 * Notice for Co-Makers
+
+### Member Census Report
+This module provides custom reports which can be filtered interactively:
+* Area
+* Gender
+* Age Bracket
+* Savings Deposit Amount (Range)
+* Share Capital Amount (Range)
+* Sorting Order (Code or Name)
