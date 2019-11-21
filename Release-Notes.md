@@ -1,3 +1,7 @@
+v2.19.3.0
+- Loan Reconstruction : Be able to use Cash Voucher to save loan reconstruction entries
+- Other Reports : Aging of Loans by Loan Type
+
 v2.19.2.1
 
 -   Official Receipt : Ensure Collector Name is retained
